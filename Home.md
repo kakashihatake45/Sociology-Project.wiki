@@ -1,0 +1,2 @@
+Welcome to the Sociology-Project wiki!
+This is a project done by me and my team as a part of our sociology course. Our project aims at understanding the marriage preferences in Indian socity, especially among college students who want pursue science .
